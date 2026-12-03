@@ -1,4 +1,4 @@
-# OctaDezx MCP Server & Offline Guardrail Toolkit (`octadezx-mcp` v1.2.0)
+# OctaDezx MCP Server & Offline Guardrail Toolkit (`octadezx-mcp` v1.2.2)
 
 [![cleverfox-77/octadezx-mcp MCP server](https://glama.ai/mcp/servers/cleverfox-77/octadezx-mcp/badges/score.svg)](https://glama.ai/mcp/servers/cleverfox-77/octadezx-mcp)
 
@@ -46,7 +46,7 @@ You can run the 4 offline deterministic tools immediately with zero API keys or 
 }
 ```
 
-To also enable live OctaDezx Cloud workspace actions (`octadezx_list_conversations`, `octadezx_verify_order`, etc.), add your `OCTADEZX_API_KEY` from [OctaDezx Settings](https://octadezx.com/settings):
+To also enable live OctaDezx Cloud workspace actions (`octadezx_list_conversations`, `octadezx_verify_order`, etc.), add your `OCTADEZX_API_KEY` from [OctaDezx Settings](https://octadezx.com/dashboard/settings):
 
 ```json
 {
@@ -86,6 +86,12 @@ Runs the full `node --test` unit suite (`test/mcp.test.js`) and JSON-RPC stdio p
 - **Official Website**: [https://octadezx.com](https://octadezx.com)
 - **MCP Documentation**: [https://octadezx.com/ai-agent-mcp-server](https://octadezx.com/ai-agent-mcp-server)
 - **Multi-Step Safety Benchmark**: [https://octadezx.com/benchmarks/multi-step-inquiries](https://octadezx.com/benchmarks/multi-step-inquiries)
+- **Free Browser Policy Conflict Auditor**: [https://octadezx.com/tools/policy-auditor](https://octadezx.com/tools/policy-auditor)
+- **Free AI Support Cost Calculator**: [https://octadezx.com/tools/ai-support-cost-calculator](https://octadezx.com/tools/ai-support-cost-calculator)
+- **Enterprise AI Support**: [https://octadezx.com/enterprise-ai-customer-support](https://octadezx.com/enterprise-ai-customer-support)
+- **B2B SaaS Support**: [https://octadezx.com/ai-customer-support-for-saas](https://octadezx.com/ai-customer-support-for-saas)
+- **Game Studio Player Support**: [https://octadezx.com/ai-player-support-for-games](https://octadezx.com/ai-player-support-for-games)
+- **Mobile App In-App Support**: [https://octadezx.com/ai-support-for-mobile-apps](https://octadezx.com/ai-support-for-mobile-apps)
 - **Pricing**: [https://octadezx.com/pricing](https://octadezx.com/pricing)
 
 License: MIT

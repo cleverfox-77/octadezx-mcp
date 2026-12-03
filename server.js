@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * OctaDezx Model Context Protocol (MCP) Server & CLI Toolkit (v1.2.1)
+ * OctaDezx Model Context Protocol (MCP) Server & CLI Toolkit (v1.2.2)
  * Dual-mode architecture:
  *   - 4 standalone deterministic local tools (zero API key, zero network required)
  *   - 5 connected OctaDezx Cloud workspace tools (when OCTADEZX_API_KEY is configured)
@@ -19,7 +19,7 @@ import {
 } from "./index.js";
 
 export const SERVER_NAME = "octadezx-mcp-server";
-export const SERVER_VERSION = "1.2.1";
+export const SERVER_VERSION = "1.2.2";
 export const PROTOCOL_VERSION = "2024-11-05";
 
 export const TOOLS = [
