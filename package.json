@@ -5,7 +5,7 @@
   "type": "module",
   "main": "index.js",
   "bin": {
-    "octadezx-mcp": "./server.js"
+    "octadezx-mcp": "server.js"
   },
   "files": [
     "index.js",
@@ -22,7 +22,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/cleverfox-77/octadezx-mcp.git"
+    "url": "git+https://github.com/cleverfox-77/octadezx-mcp.git"
   },
   "keywords": [
     "octadezx",
